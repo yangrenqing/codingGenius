@@ -1,4 +1,4 @@
-# Codex 远程注册机
+# 小天才程序员
 
 基于 Browserbase 远程浏览器服务和 DDG 邮箱别名服务的 Codex Token 自动注册工具。
 

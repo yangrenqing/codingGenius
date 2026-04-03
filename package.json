@@ -1,7 +1,7 @@
 {
-  "name": "codex-remote-registrar",
+  "name": "xiaotiancai-codex",
   "version": "1.0.0",
-  "description": "Codex远程注册机 - 基于Puppeteer和DDG邮箱别名",
+  "description": "小天才程序员 - 基于Puppeteer和DDG邮箱别名的Codex Token自动注册工具",
   "main": "index.js",
   "type": "commonjs",
   "scripts": {
@@ -12,7 +12,7 @@
     "codex",
     "puppeteer",
     "ddg",
-    "registration"
+    "xiaotiancai"
   ],
   "author": "",
   "license": "ISC",
